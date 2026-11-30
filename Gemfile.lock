@@ -148,6 +148,8 @@ GEM
       thor (~> 1.0)
     childprocess (5.1.0)
       logger (~> 1.5)
+    commonmarker (2.9.0)
+      rb_sys (~> 0.9)
     commonmarker (2.9.0-aarch64-linux)
     commonmarker (2.9.0-aarch64-linux-musl)
     commonmarker (2.9.0-arm-linux)
@@ -199,6 +201,7 @@ GEM
       multipart-post (~> 2.0)
     faraday-net_http (3.4.4)
       net-http (~> 0.5)
+    ffi (1.17.4)
     ffi (1.17.4-aarch64-linux-gnu)
     ffi (1.17.4-aarch64-linux-musl)
     ffi (1.17.4-arm-linux-gnu)
@@ -251,7 +254,7 @@ GEM
       multi_xml (>= 0.5.2)
     i18n (1.15.2)
       concurrent-ruby (~> 1.0)
-    image_processing (2.0.2)
+    image_processing (2.2.2)
     io-console (0.8.2)
     irb (1.18.0)
       pp (>= 0.6.0)
@@ -298,6 +301,7 @@ GEM
     mandate (2.2.0)
     marcel (1.2.1)
     mini_mime (1.1.5)
+    mini_portile2 (2.8.9)
     minitest (6.0.6)
       drb (~> 2.0)
       prism (~> 1.5)
@@ -306,6 +310,8 @@ GEM
     mjml-rails (5.0.0)
     mocha (3.1.0)
       ruby2_keywords (>= 0.0.5)
+    mrml (1.10.0)
+      rb_sys
     mrml (1.10.0-aarch64-linux)
     mrml (1.10.0-aarch64-linux-musl)
     mrml (1.10.0-arm-linux)
@@ -329,6 +335,9 @@ GEM
     net-smtp (0.5.1)
       net-protocol
     nio4r (2.7.5)
+    nokogiri (1.19.7)
+      mini_portile2 (~> 2.8.2)
+      racc (~> 1.4)
     nokogiri (1.19.7-aarch64-linux-gnu)
       racc (~> 1.4)
     nokogiri (1.19.7-aarch64-linux-musl)
@@ -426,6 +435,9 @@ GEM
       zeitwerk (~> 2.6)
     rainbow (3.1.1)
     rake (13.4.2)
+    rake-compiler-dock (1.12.0)
+    rb_sys (0.9.130)
+      rake-compiler-dock (= 1.12.0)
     rbs (4.1.1)
       logger
       prism (>= 1.6.0)
@@ -561,7 +573,7 @@ DEPENDENCIES
   friendly_id
   haml-rails
   httparty
-  image_processing (~> 2.0)
+  image_processing (~> 2.2)
   jiki-config!
   jwt
   kaminari
