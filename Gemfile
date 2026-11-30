@@ -30,7 +30,7 @@ gem "bootsnap", require: false
 gem "thruster", require: false
 
 # Use Active Storage variants [https://guides.rubyonrails.org/active_storage_overview.html#transforming-images]
-gem "image_processing", "~> 2.0"
+gem "image_processing", "~> 2.2"
 
 # Backs Active Storage's default :vips variant processor. Rails >= 8.1.3.1 loads
 # the vips transformer eagerly at boot, so this is required for the app to boot
