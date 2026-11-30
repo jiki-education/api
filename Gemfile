@@ -96,7 +96,7 @@ gem "aws-sdk-s3"
 gem "aws-sdk-sns"
 
 # AWS SDK Rails integration (includes SES, S3, etc.)
-gem "aws-sdk-rails", "~> 5.0"
+gem "aws-sdk-rails", "~> 5.2"
 
 # AWS ActionMailer SES integration (provides :ses and :ses_v2 delivery methods)
 gem "aws-actionmailer-ses", "~> 1"
